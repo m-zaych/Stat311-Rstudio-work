@@ -1,0 +1,127 @@
+---
+title: "Homework 2"
+author: "Michael Zaychikov"
+date: "2023-07-02"
+output: pdf_document
+---
+
+## Problem 1
+
+### a) 
+For data set 1 the median is 5 and iqr is 4. For data set 2 the median is 5 and the iqr is 9.5 This proves that the median is the same between both data sets but the iqr is larger on dataset 2.
+
+### b)
+For data set 1 the median is 6 and iqr is 4. For data set 2 the median is 7 and iqr is 4.5. This proves that the median and iqr are both larger on data set 2.
+
+### c)
+
+For data set 1 the median is 3 and iqr is 3. For data set 2 the median is 8 and the iqr is 3. This proves that the median is larger in data set 2 but the iqr is equal between both data sets.
+
+### d)
+
+For data set 1 the median is 50 and the iqr is 75. For data set two the median is 500 and the iqr is 750. This proves that the median and iqr are both larger in data set 2.
+
+## Problem 2
+
+### a)
+This data would be right skewed as the 6 million dollar houses will shift the data rightward. The data would be best represented if median and iqr were used.
+
+### b)
+The data would be symmetric as there is an even "jump" from one price to another. 25% in each quartile meaning the data is evenly distributed.
+The data would be best represented if mean and standard deviation were used.
+
+### c)
+This data would be skewed rightward as students under 21 don't drink so it would be shifted rightward for the older students that do drink.
+The data would be best represented if median and iqr were used.
+
+### d)
+The data would be right skewed as only a few would be much higher earners.
+The data would be best represented if median and iqr.
+
+## Problem 3
+
+### a)
+
+372/910 = 0.40879, 40.88%. 
+40.88% of these voters identify themselves as conservatives.
+
+### b)
+
+278/910 = 0.30549, 30.55%.
+30.55% of these voters are in favor of the citizenship option.
+
+### c)
+57/910 = 0.06263, 6.26%.
+6.26% of these voters identify themselves as conservatives and are in favor of the citezenship option.
+
+### d)
+Conservative 57/372 = 0.15322, 15.32%. 
+Moderate 120/363 = 0.33057, 33.06%. 
+Liberal 101/175 = 0.5771, 57.71%. 
+
+### e)
+The political ideology and views on immigration are dependent on one another. This is because if they were independent then all the values from any political party would be about the same. But, the asnwers are different meaning political party has some influence on the repsonses.
+
+## Problem 4
+
+### a)
+My estimates are: Q1 = 8, Median = 20 and Q3 = 45
+The first quartile is roughly 8 as about 25% of the data falls before 10 so I guessed 8. The first bin is roughly 0.40
+The median is 20 as it is the center point of all the data. The second bin is around 0.2
+The third quartile is roughly 45 as about 75% of the data falls before 50 so I guessed 45
+
+### b)
+The mean will be larger than the median because the data has outliers causing it to be positively skewed. 
+
+## Problem 5
+``` {r}
+data = c(57, 66, 69, 71, 72, 73, 74, 77, 78, 78, 79, 79, 81, 81, 82, 83, 83, 88, 89,94)
+boxplot(data, ylab = "scores", main = "final exam scores")
+```
+
+## Problem 6
+
+### a)
+The histogram shows that there is a bimodal distribution. The box plot shows the exact minimum and maximum values (this is not visble on the histogram). In addition, histograms provide the frequency for each range of data which boxplot doesn't. Also, boxplot provides the number of outliers which cannot be shown in histogram
+
+### b)
+One mode may be for mens finishing times and another mode may be for womens finishing times
+
+### c)
+The men tend to finish faster and have a more symmetric distribution than woman. The women tend to finish later and their average is closer to the first quartile as opposed to the third quartile.
+
+### d)
+This graph shows that women are right skewed when it comes to finishing times. Also, this shows that both men and women got faster as the years went by. Finally, men are always faster than women in every year.  
+
+## problem 7
+
+### a) 
+The median would be the better statistic here. This is because with the data provided the heart rate of 325 would skew the data to the right. The median on the other hand would keep the the data close to where it should be.
+
+### b)
+The mean would be the better statistic here. This is because if players are overpaid and the mean is taken this will skew the data to the right proving that the average value of an "average professional basketball player" has a salary that is considered to high thus showing they are overpaid.
+
+### c)
+The mean would be the better statistic here as the average will be better for calculating the value of all homes. In addition, with 100,000 homes the average would be slightly more resistant to outliers and thus the sum of all values for homes can be accurate
+
+### d)
+The median would be the better statistic here. This is because median removes outlier points and there can be a case where someone lived for either very long or very short after being diagnosed which could skew the data.
+
+## Problem 8
+
+``` {r}
+### a)
+val<-c(25, 27, 31, 62, 33, 38, 28, 48, 24, 32, 38, 17, 62, 40)
+mean(val)
+median(val)
+```
+Since the mean is greater than the median this means the relationship is right skewed or also known as positively skewed. Median value of 32.5 is less than the mean value of 36.07143
+
+### b)
+``` {r}
+fivenum(val)
+#40-27 = 13 this val is different than built in iqr function answer
+IQR(val)
+var(val)
+sd(val)
+```

@@ -1,0 +1,113 @@
+---
+title: "Homework 1"
+author: "Michael Zaychikov"
+date: "2023-06-25"
+output: pdf_document
+---
+## Problem 1
+### a) 
+The treatment group: 66/85 = 0.7765, 77.65%
+
+### b)
+The control group: 65/81 = 0.8025, 80.25%
+
+### c)
+The control group experienced higher improvement as 80.25% > 77.65%
+
+### d)
+Another explanation could be that they had other factors involving them
+for example drinking more fluids helps people feel better. Maybe the control
+all drank more fluids. In addition, age is not specified only "adult",
+therefore the control could have been younger on average which improves healing time. Also, it could be up to chance since it is less than a 10% difference.
+
+## Problem 2
+
+### a)
+The main research question was to see if the Buteyko method reduces the asthmas effects of people and in doing so to see if it improves their quality of life, also to see if there is a relationship between the improvement and the method.
+
+### b)
+The subjects in the study are asthma patients aged 18-69, there were 600 of them. They were later divided into two groups- one practicing the Buteyko method and one not.
+
+### c)
+The group each person was placed in is a nominal categorical variable. Ordinal and categorical for quality of life, activity, asthma sympotoms and medication reduction.
+
+## Problem 3
+
+### a)
+The sample in this study is 129 university of California undergraduate students. The population is the all undergraduate students.
+
+### b) 
+No it can't, this is because people identify themselves and they were not assigned a range of what higher class and lower class is. Some people may consider themselves poor although they are rich. This cant be generalized to the entirety of the population. Finally, only experimental study can have casual relationships. 
+
+## Problem 4
+
+### a)
+Simple random sampling, non-response bias.
+
+### b)
+Convenience sampling if friends, missing variation and may not represent full population. Only asking his friends.
+
+### c)
+Convenience sampling, leads to sampling bias, missing variation and may not represent full population.
+
+### d)
+Multistage sampling, may not represent entire population only the five classes and may have non-response bias.
+
+## Problem 5
+### a)
+Simple random sample. Pros are that there is no bias and you get an "ideal" representation of the entire population. Cons are that it may be expensive and you may not get all genders, and races involved. 
+
+### b)
+Stratified sampling. Pro is you get a representation of every individual neighborhood. Con it could be expensive to do a sample like this.
+
+### c)
+Cluster sampling. Pro is this is less time consuming and less expensive than looking at the entire population. Doesn't represent whole population, only three neighborhoods are chosen
+
+### d)
+Multistage sampling. Pro is that this is less expensive for the city. Con is only 8 neighborhoods are looked at therefore entire population isn't represented.
+
+### e)
+Convenience sampling. Only record data from one neighborhood and wont represent whole community. Pro is that its easy to collect data. Con is not representative of the whole population.
+
+## Problem 6
+### a)
+Per capita income is the response variable (y variable) while percent with bachelors degree is the explanatory variable (x variable).
+
+### b)
+People who have a bachelors degree tend to make more money. However, there are some cases on the scatter plot where this is not true. However, this is not representative of the entire population and can be considered outliers as there is a clear trend going on which is displayed.
+
+### c)
+Yes, we can conclude having a bachelor's degree increases income.
+
+## Problem 7
+### a)
+Process in which a certain number of subjects are taken and then analyzed to find/represent a trend of a larger population 
+
+### b)
+Sampling is important as it tends to represent the entire population without needing the entire population and it can be cost effective as less people/subjects need to be analyzed. 
+
+### c)
+Simple Random Sampling (SRS)
+, Systematic Sampling
+, Stratified Sampling
+, Cluster Sampling
+, Multistage Sampling
+, Convenience Sampling
+
+## Problem 8
+
+### a) 
+Independent variable causes the outcome of the dependent variable
+For example hours spent studying and the grade earned on a test. The grade is dependent on the amount of hours studied. Therefore time is the independent variable (x) and the grade is the dependent variable (y).
+
+### b)
+Observational study the researcher only observes what happens.
+Experimental study the researches manipulates certain variables.
+Example of observational study: watching a bear in the wild.
+Example of experimental study: Seeing how fast it takes a hockey player to skate one lap around the ice with two different types of blades on their skates. This is experimental as the variable being changed is the type of blade
+
+### c)
+Stratified sampling is a type of sampling method in which we split a population into groups, then randomly select some members from each group to be in the sample.
+Cluster sampling is a type of sampling method in which we split a population into clusters, then randomly select some of the clusters and include all members from those clusters in the sample.
+Stratified sampling example: people who only have green eyes are one category and people with blue eyes are another and people with brown eyes are the final category. Then 3 people from each group are randomly selected
+Cluster sampling example: people who only have green eyes are one group, people with brown eyes are another and finally people from blue eyes are the final category then randomly selected only the green and brown eyed group will be the sample.

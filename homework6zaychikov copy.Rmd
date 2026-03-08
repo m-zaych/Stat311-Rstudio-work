@@ -1,0 +1,128 @@
+---
+title: "homework6zaychikov"
+author: "Michael Zaychikov"
+date: "2023-08-04"
+output:
+  pdf_document: default
+  html_document: default
+---
+## problem 1
+The null and alternative hypothesis are incorrect. The null should be p=0.25 and the null should be p does not equal to 0.25. This is because the null and alternative hypothesis is based on the entire population not the sample. That is why the 24% hypothesis is incorrect. The hat on the p is also incorrect.
+
+## problem 2
+
+### a)
+Null: The restaurant has satisfactory sanitary conditions and the food safety regulations are met.
+
+Alternative: The restaurant does not has satisfactory sanitary conditions and the food safety regulations are not met.
+
+### b)
+The inspector will shut down the restaurant even though safety and sanitary conditions are met. 
+
+### c)
+The inspector will keep the restaurant open even though safety and sanitary conditions are not met.
+
+### d)
+Type 1 is more problematic for the restaurant owner as they lose their business and potential reputation even though their restaurant was in good condition in terms of meeting safety and sanitary regulations.
+
+### e)
+Type 2 is more problematic for the restaurant diners are they may feel they are at a clean and safe restaurant even though this is not the case and they are dining at a place that has failed regulations. 
+
+### f)
+I would rather have them have strong evidence as opposed to very strong. As a diner I would not want to take any chances so if there is suspicion of a restaurant having failed regulations for sanitary and food safety checks I would just say to shut it down right away. I wouldn't want to take a chane on a restaurant that fails checks to stay open. 
+
+## problem 3
+
+### a)
+True, this is because anything inside of the 95% confidence will also be inside the 99% confidence since 99% confidence is wider than 95%. 
+
+### b)
+False, decreasing significance level decreases the probability of making a type 1 error. 
+
+### c)
+False, it could potentially be 5 but there is not a sure fire way of knowing without more information.
+
+### d)
+True, this is because it shows the difference between chance and whether or not this was meant to happen. 
+
+## problem 4
+Null: p=0.08 
+
+Alternative: p is not equal to 0.08
+
+phat 21/194 = 0.1082
+
+Z = (0.1082 - 0.08) / sqrt(0.08(0.92)/194) = 0.282/0.019 = 1.45
+
+```{r}
+val <- 2 * (1-pnorm(1.45))
+val
+```
+0.1470585 > 0.05 and is not equal to the test statistic therefore we fail to reject the null hypothesis. 
+
+Due to failure to reject the null hypothesis this means the test statistic is not significant. It can be concluded that there is not enough evidence to say that the 8% value is inaccurate. There is not enough evidence to say that nearsightedness doesn't affect 8% of all children.
+
+## problem 5
+
+### a)
+This statement is false the success failure condition isnt met. There is not 10 successes and 10 failures. 
+
+### b)
+This statement is true because the success failure condition isn't satisfied. When there are to few successes then right skewness occurs. 
+
+### c)
+The statement is false the data is within two standard deviations therefore it is not unusual. 
+
+Standard error = sqrt(p(1-p)/n) = sqrt(0.08 * 0.92/125) = 0.024
+z score sample proportion = (0.12-0.08)/0.024 = 1.67
+### d)
+The statement is true the data is not within two standard deviations therefore it is unusual. 
+
+Standard error = sqrt(p(1-p)/n) = sqrt(0.08 * 0.92/250) = 0.0172
+z score sample proportion = (0.12-0.08)/0.0172 = 2.33
+### e)
+This statement is false it would decrease by 1/sqrt(2)
+
+## problem 6
+
+### a) 
+the population parameter is the fraction of greeks who haves life that are poorly enoguh to be considered suffering. The point estimate of this paramter is 25%. 
+
+### b)
+The conditions are met: the sample is random, and there are more than 10 failures and 10 successes
+
+### c)
+phat +- z * sqrt(phat * (1-phat)/n)
+
+0.25 + 1.96 * sqrt(0.25 * 0.75 / 1000) = 0.2768
+
+0.25 - 1.96 * sqrt(0.25 * 0.75 / 1000) = 0.2232
+
+There is 95% confidence that 22.32% to 27.68% of greeks believe they are suffering.
+
+### d)
+If we used a higher confidence level then the confidence interval would be wider as it takes in more data. 
+
+### e) 
+The confidence interval would be more narrow and precise if we used a larger sample size.
+
+## problem 7
+
+### a)
+phat +- z * sqrt(phat * (1-phat)/n)
+
+0.48 + 1.65 * sqrt(0.48 * (0.52)/331) = 0.5254
+
+0.48 - 1.65 * sqrt(0.48 * (0.52)/331) = 0.4347
+
+There is 90% confidence that 43.47% to 52.54% of Americans who decide not to go to college is because they can not afford it.
+
+### b)
+sample size = (z^2 * p * (1-p)) / (me^2)) = (1.65^2 * 0.52 * 0.48) / (0.015^2) = 0.679536 / 0.000225 = 3020.16 = 3021. You would need a survey of 3021 poeple. 
+
+## problem 8
+95% confidence use 1.96, p = 0.61, margin of error = 0.02, standard error = margin of error / 1.96
+sample size = (z^2 * p * (1-p)) / (me^2)) = (1.96^2 * 0.61 * 0.39) / (0.02^2) = 2284.8 = 2285.
+
+Would have to survey 2285 americans
+

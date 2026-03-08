@@ -1,0 +1,154 @@
+---
+title: "homework8zaychikov"
+author: "Michael Zaychikov"
+date: "2023-08-12"
+output:
+  pdf_document: default
+  html_document: default
+---
+
+## problem 1
+sample mean = (21.015 + 18.985)/2 = 20
+
+conf int = sample mean +/- tsar(alpha/2, df)(sd/sqrt(n))
+
+21.015 = 20 + 2.03 (sd/6) 
+Sd = 3
+
+## problem 2
+### a)
+The point estimate for average height is 171.1. Point estimate for median is 170.3
+
+### b)
+The point estimate for standard devation is. 9.4. Point estimate for iqr is q3-q1 = 177.8 - 163.8 = 14
+
+### c) 
+In order to be strange must be outside of 2 sd. 180 is not unusually tall as it is within 2 sd of the mean. 155 is also within two sd. two sd is 18.8 cm and both 155 and 180 are less than 18 away from the mean. 
+
+### d)
+No, these are estimate so they will not be the exact same but they should be close. 
+
+### e)
+This is done through standard error. sd = 9.4, n = 507. 9.4/sqrt(507) = 0.4174. the standard error would be 0.4174
+
+## problem 3
+### a)
+null: ho <= 35 mu gram/l
+
+alternative: ha>35 mu gram/l
+
+### b)
+the distribution seems normal, sample size is large enough for independence but we are unsure if the sample is random 
+
+### c)
+```{r}
+x1 <- 35
+x2 <- 124.32
+sd <- 37.74
+n <- 54
+tscore <- (x2-x1) / (sd/sqrt(n))
+```
+since the t score is roughly 17 but the pval is small we can reject the null hypothesis. reject the idea lead concentration is less than or equal to 35. 
+
+## problem 4
+null ho: pless1 = p1
+alternative ha: pless1 not equal p1
+```{r}
+m1 <- 44.51
+sd1 <- 13.32
+n1 <- 23
+m2 <- 56.81
+sd2 <- 16.13
+n2 <- 23
+test <- (m1 - m2)/sqrt((sd1^2)/n1 + (sd2^2)/n2)
+degreesfree = ((sd1^2) /n1 + (sd2^2) / n2)^2 / ((((sd1^2 / 23)^2) / (n1-1)) + (((sd2^2 / n2)^2) / (n2-1)))
+rejection <- -qt(0.975, df=degreesfree)
+pval <- 2*pt(-2.82,22)
+```
+test = -2.819881
+pval 0.0099 < 0.05 we reject the null saying prices are not different 
+
+## problem 5
+### a)
+null: ho p6 = p13
+
+alternative: ha p6 not equal p13
+
+all tests pass
+```{r}
+t <- -3.33/(3.01/sqrt(6)) 
+degreesfreedom <- 5
+pval <- 0.042
+```
+0.042 < 0.05 therefore we reject the null and this shows there is a difference. 
+
+### b)
+```{r}
+xdiff <- -3.33
+tstar <- 2.571
+sdiff <- 3.01
+ndiff <- 6
+cilow <- xdiff - tstar * (sdiff/sqrt(ndiff))
+ciup <- xdiff + tstar * (sdiff/sqrt(ndiff))
+```
+95% confident that the mean difference between the crshes on the 6th and 13th is between -6.4893 and -0.1707
+
+### c)
+I disagree with this statment as the was an observational study not experimental. correlation is not causation. 
+
+## problem 6
+```{r}
+m1 <- 44.51
+sd1 <- 13.32
+n1 <- 23
+m2 <- 56.81
+sd2 <- 16.13
+n2 <- 23
+degreesfree = ((sd1^2) /n1 + (sd2^2) / n2)^2 / ((((sd1^2 / n1)^2) / (n1-1)) + (((sd2^2 / n2)^2) / (n2-1)))
+z <- qt(0.975, df = degreesfree)
+se <- sqrt((sd1^2)/n1 + (sd2^2)/n2)
+ciup <- (m1-m2) + (z*se)
+cilow <- (m1-m2) - (z*se)
+```
+There is 95% confidence that the difference in 1 carat diamond and 0.99 carat diamonds average price is in the range of (-21.09969, -3.500307). 
+
+## problem 7
+### a)
+```{r}
+sm <- 801
+sd <- 117
+n <- 28
+tstar <- 2.771
+cilow <- sm - tstar * (sd/sqrt(n))
+ciup <- sm + tstar * (sd/sqrt(n))
+```
+There is 99% confidence the average stance duraiton is in the rnage of (739.7306 and 862.2694)
+
+### b)
+Tstat,df = (x1bar - x2bar)/sqrt(s1^2/n1 + s2^2/n2)
+```{r}
+x1bar = 801
+x2bar = 780
+s1 = 117
+s2 = 72
+df = 15
+n1 =28
+n2=16
+tstat <- (x1bar - x2bar)/sqrt((s1^2/n1) + ((s2^2)/n2))
+pval <- 1-pt(0.7365,27)
+```
+0.7365, 15 corresponds to p value of 0.2338, therefore we fail reject the null as p is greater than alpha of 0.05. conclude there is not enough evidence that average stance is different. 
+
+### c)
+```{r}
+sm1 <- 801
+sd1 <- 117
+n1 <- 28
+sm2 <- 780
+sd2 <- 72 
+n2 <- 16
+tstar <- 2.131
+cilow <- (sm1 - sm2) - tstar * sqrt(((sd1^2)/n1) + ((sd2^2)/n2))
+ciup <- (sm1 - sm2) + tstar * sqrt(((sd1^2)/n1) + ((sd2^2)/n2))
+```
+There is 95% confidence the average stance duration is in the rnage of (-39.7575 and 81.7575). Since there is 0 in the interval this shows there is not statistical difference. Part b proves the same conclusion.

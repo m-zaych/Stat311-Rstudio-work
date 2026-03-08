@@ -1,0 +1,129 @@
+---
+title: "homework4zaychikov"
+author: "Michael Zaychikov"
+date: "2023-07-15"
+output:
+  pdf_document: default
+  html_document: default
+---
+```{r}
+library(tidyverse)
+```
+
+##problem 1
+
+### a)
+N(mu, sd)
+men age 30-34 N(mean= 4313 seconds, standard deviation = 583 seconds), men~ N(4313, 583). 
+women age 25-29 N(mean= 5261 seconds, standard deviation = 807 seconds), women~ N(5261, 807).
+
+### b)
+z score = (time - mean) / sd. 
+leo z score = (4948-4313) / 583 = 1.0892, mary z score = (5513-5261) / 807 = 0.3123.
+These z scores show that they were both slower than the mean time in their respective categories as the z scores were larger than zero. However, based on the z scores Mary performed better compared to her group than Leo as her z score was closer to the 0 than Leo's indicating she was closer to the mean time. Z-score measures the relative position from the mean using standard deviation.
+
+### c)
+Based on the z scores Mary performed better compared to her group than Leo as her z score was closer to the 0 than Leo's indicating she was closer to the mean time for her respective group.
+
+### d)
+``` {r}
+1- pnorm(1.0892)
+```
+Leo was only faster than 13.80% of the people in his group. 
+### e)
+``` {r}
+1-pnorm(0.3123)
+```
+Mary was faster than 37.74% of the people in her group. 
+
+### f)
+Yes, they would be different. This is because is the distribution isn't normal then z score is no longer relevant. z-score would be the same, but you cannot use the z-table or pnorm to calculate the probability/percentage because it is no longer normal. This proves that the answers from the previous parts would be different. 
+
+## Problem 2
+
+185 + zstar * sd = 220, 1-0.185 = 0.815, zstar = 0.815 this mean we use 0.9, sd = (220-185)/0.9 = 38.8889 or 38.89
+
+## Problem 3
+
+### a)
+50% of trees would be above 191 inches in diameter as typically in a normal distribution 50% of the data is above the mean and 50% is below the mean.
+
+### b)
+```{r}
+pnorm(190, 191, 22.4) - pnorm(180, 191, 22.4)
+```
+17.05% of trees will be between 190 and 180 inches. 
+
+### c)
+```{r}
+qnorm(0.25, 191, 22.4)
+```
+175.8914 inches is the diameter that represents the bottom 25% of trees
+
+### d)
+```{r}
+qnorm(0.75, 191, 22.4)
+```
+206.1086 inches is the diameter that represents the top 25% of trees
+
+## Problem 4
+
+### a)
+```{r}
+Handout_1 <- read.csv("Handout_1.csv")
+```
+
+```{r}
+ ggplot(data = Handout_1, aes(x = SALARY, y = COMMIT)) + geom_point()
+```
+```{r}
+cor(Handout_1$COMMIT, Handout_1$SALARY)
+```
+The relationship between the variables commit and salary is a weak, positive, linear relationship. Since, the graph is weak it is difficult to determine the presence of outliers. The corelation is 0.3807016
+
+### b)
+```{r}
+model <- lm(COMMIT ~ SALARY, data = Handout_1)
+summary(model)
+```
+Commit hat = -31.8657 + 1.9138 salary 
+
+### c)
+Since the intercept is -31.8657 this show that the intercept when salary is zero commit is -31.8657. This is not possible but has the rest of the data make sense. The slope is 1.9138 which shows that for each individual increase in 1 unit of salary the commit will increase by 1.9138. 
+
+## problem 5
+```{r}
+Class_Data <- read.csv("Class_Data.csv")
+```
+
+### a)
+```{r}
+ggplot(data = Class_Data, aes(x = Age, y = Credits)) + geom_point()
+```
+
+
+```{r}
+cor(Class_Data$Age, Class_Data$Credits)
+```
+There is a negative and weak correlation between age and credits. With that said the older someone is the less credits they will have.
+
+### b)
+```{r}
+model <- lm(Credits ~ Age, data = Class_Data)
+summary(model)
+```
+multiple R-squared:  0.06376. 6.376% of the variation in credits is explained by the model/age.
+
+### c) 
+credits hat= 23.4099 + (-0.4025)age, credits hat=23.4099-0.4025*age. The y intercept is 23.4099 which means when the age is zero they start with 23.4099 credits. This doesn't make sense but is done to have the rest of the equation work. The slope is negative meaning the older someone gets the less credits they will have. The slope (-0.4025) means that for each indivudal increase in age the amount of credits by -0.4025. 
+
+### d)
+```{r}
+model <- lm(Credits ~ Age, data = Class_Data)
+res <- resid(model)
+plot(fitted(model), res)
+abline(0,0)
+hist(res)
+ggplot(data = model, aes(x = res)) + geom_histogram() + xlab("residuals")
+```
+The plot shows us that the highest residual occured at the lowest point and the most points are within 15-16.5 on the x-axis. The histogram of residuals shows that the residuals are fairly normal and are not skewed. 

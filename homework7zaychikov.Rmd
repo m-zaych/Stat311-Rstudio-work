@@ -1,0 +1,106 @@
+---
+title: "homework7zaychikov"
+author: "Michael Zaychikov"
+date: "2023-08-12"
+output:
+  pdf_document: default
+  html_document: default
+---
+
+## probblem 1
+In the control sample there are 4 alive which is less than 10 which means central limit theorem will fail. If we construct this confidence interval there will not be a normal distribution.
+
+## probblem 2
+### a)
+This statement is false because the entire confidence interval is postive. 
+
+### b)
+True 
+
+### c)
+True
+
+### d)
+True
+
+### e)
+This statement is false because the values would just be flipped as in the example problem it was male-female but here it would ask for female-male.
+
+## probblem 3
+### a)
+```{r}
+z <- 1.96
+phat <- 0.79
+phatsec <- 0.55
+nfirst <- 347
+nsec <- 617 
+```
+```{r}
+se <- sqrt(((phat*(1-phat))/nfirst)+((phatsec*(1-phatsec))/nsec))
+upbound <- phat-phatsec+z*se
+lowbound <-phat-phatsec-z*se
+```
+
+There is 95% confidence that the proportion of democrats who support are 18.1882% to 29.8118% larger than the proportion of independents who are for the plan.
+
+### b)
+True, this is because the confidence interval states democrats are typically more supportive than their independent counterparts. 
+
+## probblem 4
+### a)
+null hypothesis: pr - pd = 0 or pr = pd
+alternative hypothesis: pr-pd not equal 0 or pr doesnt equal pd
+
+```{r}
+phat = (264+299)/(318+369)
+prhat=264/318
+pdhat=299/369
+z<- (prhat-pdhat) / sqrt((phat*(1-phat))/318 + (phat*(1-phat))/369)
+pval <- 2*pnorm(-abs(z))
+```
+0.4990992 roughly 0.4990
+
+0.4990 > 0.05 therefore we fail reject the null hypothesis. There is significant evidence saying democrats and republicans have different opinions.
+
+### b)
+This would be a type 2 error where we fail to reject the null, but the alternative is correct. 
+
+## probblem 5
+null hypothesis: pc - pt = 0 or pc = pt
+alternative hypothesis: pc-pt not equal 0 or pc doesnt equal pt
+```{r}
+phat = (35+35)/(292+203)
+pchat=35/292
+pthat=35/203
+z<- (pthat-pchat) / sqrt((phat*(1-phat))/203 + (phat*(1-phat))/292)
+pval <- 2*pnorm(-abs(z))
+```
+0.09887008 roughly is 0.0989
+
+0.0989 > 0.05 therefore we fail to reject the null hypothesis. There isnt significant evidence saying truck drivers are more sleep deprived.
+
+## probblem 6
+### a)
+null: proportion of autism with prenatal vitamins is same as that without prenatal vitamins 
+alternative: proportion of autism with prenatal vitamins is different than that without prenatal vitamins 
+
+null: pp = ppv
+alt: pp not equal to ppv
+
+### b)
+There are at least 10 successes and 10 failures for each category so we can proceed with testing. 
+
+```{r}
+pp <- 111/181
+ppv <- 143/ 302
+phat = (111 + 143)/ (181 + 302)
+z <- (pp - ppv) / sqrt((phat*(1-phat))/181 + (phat*(1-phat))/302)
+pval <- 2*pnorm(-abs(z))
+```
+0.0029 < 0.05 We reject the null as they are not equal to each other. If prenatal vitamins arent taken they are more likely to have autistic children. 
+
+### c)
+No this title isnt approporiate as it is not a direct relationship. An alternative title could be "avoiding prenatal vitamins could lead to increased chances of birthing an autistic child."
+
+## probblem 7
+No this wont work as this is the same group of poeple who have an option to have their mind changed later. There is an overlap between the groups. 
